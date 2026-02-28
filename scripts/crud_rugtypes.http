@@ -1,0 +1,25 @@
+POST http://localhost:3000/addrugtype.test.php
+Content-Type: application/x-www-form-urlencoded
+
+RugTypeID=10
+&RugTypeCode=DEC
+&RugTypeName=Decor
+&RugTypeAisleNumber=9
+
+### List Rug Types
+GET http://localhost:3000/listrugtypes.test.php
+
+### Change Rug Type
+POST http://localhost:3000/changerugtype.test.php
+Content-Type: application/x-www-form-urlencoded
+
+RugTypeID=10
+&RugTypeCode=DEC2
+&RugTypeName=Decorative
+&RugTypeAisleNumber=11
+
+### Remove Rug Type
+POST http://localhost:3000/removerugtype.test.php
+Content-Type: application/x-www-form-urlencoded
+
+RugTypeID=10

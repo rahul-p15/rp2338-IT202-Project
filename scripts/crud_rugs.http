@@ -1,0 +1,36 @@
+### Add Rug
+POST http://localhost:3000/addrug.test.php
+Content-Type: application/x-www-form-urlencoded
+
+RugID=99
+&RugCode=R099
+&RugName=Test Rug
+&RugDescription=This is a test rug description, it is only used for Phase 2 testing
+&RugMaterial=Wool
+&RugSize=5x8
+&RugTypeID=1
+&RugBuyPrice=50.00
+&RugSellPrice=99.99
+
+### List Rugs
+GET http://localhost:3000/listrugs.test.php
+
+### Change Rug
+POST http://localhost:3000/changerug.test.php
+Content-Type: application/x-www-form-urlencoded
+
+RugID=99
+&RugCode=R199
+&RugName=Updated Test Rug
+&RugDescription=This rug has been updated for testing purposes, the change confirms update works
+&RugMaterial=Cotton
+&RugSize=6x9
+&RugTypeID=2
+&RugBuyPrice=55.00
+&RugSellPrice=110.00
+
+### Remove Rug
+POST http://localhost:3000/removerug.test.php
+Content-Type: application/x-www-form-urlencoded
+
+RugID=99
