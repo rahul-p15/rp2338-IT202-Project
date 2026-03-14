@@ -1,4 +1,10 @@
 <h2>Add New Rug</h2>
+<!-- Rahul Patel
+// IT202 Section 002
+// Phase 3 Assignment
+// 03/13/2026
+// rp2338@njit.edu
+-->
 
 <form action="index.php?content=addrug" method="post">
     Rug Code:<br>

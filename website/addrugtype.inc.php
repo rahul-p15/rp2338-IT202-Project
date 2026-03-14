@@ -1,4 +1,10 @@
 <?php
+// Rahul Patel
+// IT202 Section 002
+// Phase 3 Assignment
+// 03/13/2026
+// rp2338@njit.edu
+
 require_once('database.php');
 
 echo "<h2>addrugtype.inc.php loaded</h2>";
