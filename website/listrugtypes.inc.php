@@ -24,12 +24,12 @@ if ($result && $result->num_rows > 0) {
 
     while ($row = $result->fetch_assoc()) {
         echo "<tr>";
-        echo "<td>" . $row['rug_type_id'] . "</td>";
-        echo "<td>" . $row['rug_type_code'] . "</td>";
-        echo "<td>" . $row['rug_type_name'] . "</td>";
-        echo "<td>" . $row['rug_type_aisle_number'] . "</td>";
-        echo "<td>" . $row['date_time_created'] . "</td>";
-        echo "<td>" . $row['date_time_updated'] . "</td>";
+        echo "<td>" . htmlspecialchars($row['rug_type_id']) . "</td>";
+        echo "<td>" . htmlspecialchars($row['rug_type_code']) . "</td>";
+        echo "<td>" . htmlspecialchars($row['rug_type_name']) . "</td>";
+        echo "<td>" . htmlspecialchars($row['rug_type_aisle_number']) . "</td>";
+        echo "<td>" . htmlspecialchars($row['date_time_created']) . "</td>";
+        echo "<td>" . htmlspecialchars($row['date_time_updated']) . "</td>";
         echo "</tr>";
     }
 

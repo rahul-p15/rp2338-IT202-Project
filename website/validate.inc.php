@@ -4,14 +4,30 @@ require_once('database.php');
 
 $db = getDB();
 
-$email = $_POST['email_address'];
-$password = hash('sha256', $_POST['password']);
+$email = filter_input(INPUT_POST, 'email_address', FILTER_SANITIZE_EMAIL);
+$password_input = filter_input(INPUT_POST, 'password', FILTER_UNSAFE_RAW);
+
+if (!$email || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
+    $error = "Invalid email format.";
+    include('error.php');
+    exit();
+}
+
+if (!$password_input || trim($password_input) === '') {
+    $error = "Password cannot be blank.";
+    include('error.php');
+    exit();
+}
+
+$password = hash('sha256', $password_input);
 
 $sql = "SELECT * FROM rug_users WHERE email_address = ? AND password = ?";
 $stmt = $db->prepare($sql);
 
 if (!$stmt) {
-    die("SQL Error: " . $db->error);
+    $error = "SQL Error: " . $db->error;
+    include('error.php');
+    exit();
 }
 
 $stmt->bind_param("ss", $email, $password);
@@ -31,7 +47,9 @@ if ($result->num_rows == 1) {
     header("Location: index.php");
     exit();
 } else {
-    echo "<h2>Sorry, login incorrect for the Rug Inventory Website</h2>";
+    $error = "Sorry, login incorrect for the Rug Inventory Website";
+    include('error.php');
+    exit();
 }
 
 $db->close();
