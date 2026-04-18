@@ -1,41 +1,283 @@
 body {
-    background-color: #5a3e2b;
-    color: #f5e6cc;
     font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4efe9;
+    color: #2f241f;
     margin: 0;
     padding: 0;
 }
 
+header, nav, main, footer, section, div {
+    box-sizing: border-box;
+}
+
+h1, h2, h3 {
+    margin-top: 0;
+    color: #4b2e2e;
+}
+
+a {
+    color: #7a1f1f;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #d4c3b5;
+    margin: 20px 0;
+}
+
+body > h1,
+body > h2,
+body > h3,
+body > p,
+body > form,
+body > table,
+body > div,
+body > section {
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
 .login-title {
     text-align: center;
-    color: #f0d9b5;
-    margin-top: 60px;
+    margin-top: 80px;
+    color: #4b2e2e;
 }
 
 .login-form {
-    background-color: #4a2c1a;
-    border: 2px solid #2b1a0f;
-    padding: 25px;
-    width: 320px;
-    margin: 40px auto;
-    text-align: center;
-    border-radius: 10px;
+    width: 350px;
+    margin: 30px auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
 }
 
-.login-form input {
-    width: 90%;
+.login-form input[type="email"],
+.login-form input[type="password"],
+.login-form input[type="text"],
+.login-form input[type="number"] {
+    width: 100%;
     padding: 10px;
-    margin: 10px 0;
-    border: 1px solid #2b1a0f;
+    margin-top: 6px;
+    border: 1px solid #bfaea0;
+    border-radius: 8px;
+    box-sizing: border-box;
 }
 
 .login-form input[type="submit"] {
-    background-color: #2b1a0f;
-    color: #f5e6cc;
+    width: 100%;
+    background-color: #6b4f3a;
+    color: white;
     border: none;
+    padding: 12px;
+    border-radius: 8px;
     cursor: pointer;
+    font-size: 16px;
 }
 
 .login-form input[type="submit"]:hover {
-    background-color: #7a5230;
+    background-color: #543c2c;
+}
+
+header {
+    background-color: #6b4f3a;
+    color: white;
+    padding: 25px 30px 15px 30px;
+}
+
+header h1 {
+    color: white;
+    margin-bottom: 10px;
+    font-size: 42px;
+}
+
+header p {
+    margin: 0;
+    font-size: 20px;
+    color: #f7ede4;
+}
+
+nav {
+    background-color: #f8f4ef;
+    border-bottom: 2px solid #d8c7b8;
+    padding: 15px 30px;
+}
+
+nav a {
+    margin-right: 18px;
+    font-size: 17px;
+}
+
+form {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    max-width: 700px;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="password"],
+form input[type="number"],
+form textarea,
+form select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    margin-bottom: 14px;
+    border: 1px solid #bfaea0;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+input[type="submit"],
+button {
+    background-color: #6b4f3a;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-right: 6px;
+}
+
+input[type="submit"]:hover,
+button:hover {
+    background-color: #543c2c;
+}
+
+table {
+    width: calc(100% - 60px);
+    margin: 20px 30px;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+table th {
+    background-color: #6b4f3a;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+table td {
+    padding: 12px;
+    border-bottom: 1px solid #e5d8cc;
+    vertical-align: top;
+}
+
+table tr:nth-child(even) {
+    background-color: #faf7f3;
+}
+
+table tr:hover {
+    background-color: #f2e8df;
+}
+
+footer {
+    margin-top: 40px;
+    background-color: #6b4f3a;
+    color: white;
+    padding: 20px 30px;
+    line-height: 1.7;
+}
+
+footer p,
+footer div {
+    margin: 0;
+}
+
+.inventory-box {
+    background-color: #ffffff;
+    border-left: 6px solid #6b4f3a;
+    padding: 20px;
+    margin: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    max-width: 500px;
+}
+
+.inventory-box p {
+    font-size: 20px;
+    margin: 12px 0;
+}
+
+.message-box {
+    background-color: #ffffff;
+    padding: 20px;
+    margin: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* fixes small forms inside action cells */
+table form {
+    background: transparent;
+    padding: 0;
+    margin: 0;
+    box-shadow: none;
+    border-radius: 0;
+    max-width: none;
+    display: inline;
+}
+
+table td form {
+    display: inline;
+}
+
+table td button,
+table td input[type="submit"] {
+    margin: 2px 4px 2px 0;
+}
+
+.actions-cell {
+    white-space: nowrap;
+}
+
+.banner-img {
+    width: 100%;
+    max-width: 900px;
+    height: 220px;
+    object-fit: cover;
+    margin-top: 20px;
+    border-radius: 12px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+header {
+    background-color: #6b4f3a;
+    color: white;
+    padding: 25px 30px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+    margin-bottom: 10px;
 }
